@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>WebRTC Cliente</title>
+    <style>
+      /* Apenas para organizar os vídeos lado a lado */
+      video {
+        width: 45%;
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>WebRTC Simples</h2>
+
+    <div>
+      <video id="localVideo" autoplay muted playsinline></video>
+      <video id="remoteVideo" autoplay playsinline></video>
+    </div>
+
+    <button id="startButton">Iniciar Câmera</button>
+    <button id="callButton" disabled>Ligar</button>
+
+    <script src="client.js"></script>
+  </body>
+</html>
